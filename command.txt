@@ -1,7 +1,7 @@
-first-github-learning
+first-github-learning haha
 git init
 git add .
-git commit -m "first github commit"
+git commit -m "first github learning"
 git branch -M main
 git remote add origin https://github.com/ExTanmoy/first-github-learning.git
 git push -u origin main 
